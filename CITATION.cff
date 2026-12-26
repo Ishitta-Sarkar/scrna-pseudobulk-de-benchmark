@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Pseudobulk versus cell-level differential expression in multi-donor single-cell RNA-seq"
+type: software
+authors:
+  - family-names: Sarkar
+    given-names: Ishitta
+    orcid: "https://orcid.org/0009-0008-1028-6010"
+license: MIT
+version: 1.0.0
+date-released: "2026-12-26"
+references:
+  - type: article
+    title: "Multiplexed droplet single-cell RNA-sequencing using natural genetic variation"
+    authors:
+      - family-names: Kang
+        given-names: Hyun Min
+    journal: "Nature Biotechnology"
+    year: 2018
+    doi: "10.1038/nbt.4042"
