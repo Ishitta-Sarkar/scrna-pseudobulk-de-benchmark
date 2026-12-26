@@ -1,0 +1,25 @@
+cell_type,method,design,n_genes,n_called_fdr05,n_called_up,n_called_down,isg_panel_tested,isg_panel_called,isg_panel_called_up,isg_recall,null_mean_false_positives,null_median_false_positives,null_fraction_of_calls
+B cells,cell_welch,cells pooled across donors,3519,1144,522,622,12,12,12,1.0,14.8,14.0,0.012937062937062937
+B cells,cell_wilcoxon,cells pooled across donors,3519,1129,531,598,12,12,12,1.0,16.65714285714286,16.0,0.01475389092749589
+B cells,pb_edger_ql_paired,~ donor + condition,3519,793,442,351,12,12,12,1.0,0.2285714285714285,0.0,0.00028823635381012425
+B cells,pb_edger_ql_unpaired,~ condition,3519,713,408,305,12,12,12,1.0,0.2285714285714285,0.0,0.00032057703866960523
+B cells,pb_limma_paired,~ donor + condition,3519,574,352,222,12,12,12,1.0,0.0857142857142857,0.0,0.0001493280238924838
+B cells,pb_limma_unpaired,~ condition,3519,524,325,199,12,12,12,1.0,0.0857142857142857,0.0,0.00016357688113413302
+CD14+ Monocytes,cell_welch,cells pooled across donors,5395,4008,1124,2884,12,12,12,1.0,296.51428571428573,286.0,0.07398061020815512
+CD14+ Monocytes,cell_wilcoxon,cells pooled across donors,5395,3925,1188,2737,12,12,12,1.0,325.37142857142857,283.0,0.08289717925386715
+CD14+ Monocytes,pb_edger_ql_paired,~ donor + condition,5395,3126,1580,1546,12,12,12,1.0,0.4857142857142857,0.0,0.00015537885019650853
+CD14+ Monocytes,pb_edger_ql_unpaired,~ condition,5395,2958,1497,1461,12,12,12,1.0,0.4857142857142857,0.0,0.00016420361247947455
+CD14+ Monocytes,pb_limma_paired,~ donor + condition,5395,2976,1504,1472,12,12,12,1.0,0.2571428571428571,0.0,8.640552995391704e-05
+CD14+ Monocytes,pb_limma_unpaired,~ condition,5395,2811,1436,1375,12,12,12,1.0,0.2571428571428571,0.0,9.147735935355999e-05
+CD4 T cells,cell_welch,cells pooled across donors,6789,2236,860,1376,12,12,12,1.0,271.51428571428573,239.0,0.12142857142857144
+CD4 T cells,cell_wilcoxon,cells pooled across donors,6789,2157,916,1241,12,12,12,1.0,272.42857142857144,267.0,0.12629975495065898
+CD4 T cells,pb_edger_ql_paired,~ donor + condition,6789,1588,874,714,12,12,12,1.0,1.2,0.0,0.0007556675062972292
+CD4 T cells,pb_edger_ql_unpaired,~ condition,6789,1030,653,377,12,12,12,1.0,1.2,0.0,0.0011650485436893203
+CD4 T cells,pb_limma_paired,~ donor + condition,6789,1107,688,419,12,12,12,1.0,0.0571428571428571,0.0,5.161956381468573e-05
+CD4 T cells,pb_limma_unpaired,~ condition,6789,791,542,249,12,12,12,1.0,0.0571428571428571,0.0,7.224128589488887e-05
+FCGR3A+ Monocytes,cell_welch,cells pooled across donors,3237,1862,663,1199,12,12,12,1.0,75.14285714285714,74.0,0.040355992020868495
+FCGR3A+ Monocytes,cell_wilcoxon,cells pooled across donors,3237,1850,681,1169,12,12,12,1.0,83.71428571428571,78.0,0.045250965250965246
+FCGR3A+ Monocytes,pb_edger_ql_paired,~ donor + condition,3237,1348,766,582,12,12,12,1.0,0.4857142857142857,0.0,0.0003603221704111912
+FCGR3A+ Monocytes,pb_edger_ql_unpaired,~ condition,3237,1247,721,526,12,12,12,1.0,0.4857142857142857,0.0,0.00038950624355596285
+FCGR3A+ Monocytes,pb_limma_paired,~ donor + condition,3237,1171,705,466,12,12,12,1.0,0.3428571428571428,0.0,0.00029279004513846525
+FCGR3A+ Monocytes,pb_limma_unpaired,~ condition,3237,1102,661,441,12,12,12,1.0,0.3428571428571428,0.0,0.00031112263417163593

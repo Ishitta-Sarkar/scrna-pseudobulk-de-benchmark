@@ -1,0 +1,28 @@
+{
+  "dataset": "Kang et al. 2018, GEO GSE96583, batch 2 (GSM2560248 control, GSM2560249 IFN-beta stimulated)",
+  "n_cells_deposited": 29065,
+  "n_cells_singlets": 24673,
+  "n_genes_deposited": 35635,
+  "n_donors": 8,
+  "donors": [
+    "101",
+    "1015",
+    "1016",
+    "1039",
+    "107",
+    "1244",
+    "1256",
+    "1488"
+  ],
+  "n_cells_control": 12315,
+  "n_cells_stimulated": 12358,
+  "min_cells_threshold": 20,
+  "eligible_cell_types": [
+    "B cells",
+    "CD14+ Monocytes",
+    "CD4 T cells",
+    "FCGR3A+ Monocytes"
+  ],
+  "median_library_size_singlets": 1246.0,
+  "median_genes_detected_singlets": 519.0
+}

@@ -1,0 +1,5 @@
+cell_type,n_pseudobulk_samples_control,n_genes_tested_null,n_pseudobulk_samples_all,n_genes_tested_perturbation
+B cells,8,3761,16,3519
+CD14+ Monocytes,8,5931,16,5395
+CD4 T cells,8,7194,16,6789
+FCGR3A+ Monocytes,8,3271,16,3237
