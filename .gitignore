@@ -1,0 +1,14 @@
+data/raw/
+data/work/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.h5ad
+.ipynb_checkpoints/
+
+
+
+
+
+
+
