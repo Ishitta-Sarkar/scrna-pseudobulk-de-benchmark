@@ -1,0 +1,189 @@
+{
+  "cell_type": "CD14+ Monocytes",
+  "condition": "control",
+  "sizes": [
+    25,
+    50,
+    100
+  ],
+  "draws_per_size": 3,
+  "seed": 2018,
+  "min_control_cells_per_donor": 126,
+  "full_control_cells": 2785,
+  "full_control_cells_per_donor": {
+    "101": 202,
+    "1015": 779,
+    "1016": 369,
+    "1039": 126,
+    "107": 209,
+    "1244": 415,
+    "1256": 390,
+    "1488": 295
+  },
+  "n_genes_tested": 5931,
+  "n_splits": 35,
+  "size_note": "200 cells per donor was not possible: one donor has fewer than 200 control CD14+ monocytes.",
+  "pseudobulk_software": "edgeR 4.4.2 limma 3.62.1 R 4.4.3",
+  "summary": [
+    {
+      "cells_per_donor_label": "25",
+      "method": "cell_welch",
+      "n_tests": 105,
+      "median_n_fdr": 1.0,
+      "mean_n_fdr": 1.5047619047619047,
+      "min_n_fdr": 0,
+      "max_n_fdr": 7,
+      "mean_frac_nominal": 0.056121588746778424
+    },
+    {
+      "cells_per_donor_label": "25",
+      "method": "cell_wilcoxon",
+      "n_tests": 105,
+      "median_n_fdr": 1.0,
+      "mean_n_fdr": 1.9428571428571428,
+      "min_n_fdr": 0,
+      "max_n_fdr": 15,
+      "mean_frac_nominal": 0.057120376392000065
+    },
+    {
+      "cells_per_donor_label": "25",
+      "method": "pb_edger_ql",
+      "n_tests": 105,
+      "median_n_fdr": 3.0,
+      "mean_n_fdr": 3.0952380952380953,
+      "min_n_fdr": 0,
+      "max_n_fdr": 11,
+      "mean_frac_nominal": 0.05114210243193551
+    },
+    {
+      "cells_per_donor_label": "25",
+      "method": "pb_limma",
+      "n_tests": 105,
+      "median_n_fdr": 0.0,
+      "mean_n_fdr": 0.0,
+      "min_n_fdr": 0,
+      "max_n_fdr": 0,
+      "mean_frac_nominal": 0.05103291021348684
+    },
+    {
+      "cells_per_donor_label": "50",
+      "method": "cell_welch",
+      "n_tests": 105,
+      "median_n_fdr": 10.0,
+      "mean_n_fdr": 12.285714285714286,
+      "min_n_fdr": 0,
+      "max_n_fdr": 39,
+      "mean_frac_nominal": 0.07479506386941896
+    },
+    {
+      "cells_per_donor_label": "50",
+      "method": "cell_wilcoxon",
+      "n_tests": 105,
+      "median_n_fdr": 12.0,
+      "mean_n_fdr": 14.638095238095238,
+      "min_n_fdr": 0,
+      "max_n_fdr": 44,
+      "mean_frac_nominal": 0.07632054339186357
+    },
+    {
+      "cells_per_donor_label": "50",
+      "method": "pb_edger_ql",
+      "n_tests": 105,
+      "median_n_fdr": 1.0,
+      "mean_n_fdr": 2.0285714285714285,
+      "min_n_fdr": 0,
+      "max_n_fdr": 10,
+      "mean_frac_nominal": 0.05362783116956107
+    },
+    {
+      "cells_per_donor_label": "50",
+      "method": "pb_limma",
+      "n_tests": 105,
+      "median_n_fdr": 0.0,
+      "mean_n_fdr": 0.6761904761904762,
+      "min_n_fdr": 0,
+      "max_n_fdr": 6,
+      "mean_frac_nominal": 0.04744401891594608
+    },
+    {
+      "cells_per_donor_label": "100",
+      "method": "cell_welch",
+      "n_tests": 105,
+      "median_n_fdr": 60.0,
+      "mean_n_fdr": 70.67619047619047,
+      "min_n_fdr": 6,
+      "max_n_fdr": 215,
+      "mean_frac_nominal": 0.1013239556486901
+    },
+    {
+      "cells_per_donor_label": "100",
+      "method": "cell_wilcoxon",
+      "n_tests": 105,
+      "median_n_fdr": 62.0,
+      "mean_n_fdr": 74.39047619047619,
+      "min_n_fdr": 4,
+      "max_n_fdr": 218,
+      "mean_frac_nominal": 0.10432834742394681
+    },
+    {
+      "cells_per_donor_label": "100",
+      "method": "pb_edger_ql",
+      "n_tests": 105,
+      "median_n_fdr": 0.0,
+      "mean_n_fdr": 0.6,
+      "min_n_fdr": 0,
+      "max_n_fdr": 15,
+      "mean_frac_nominal": 0.052034909394545206
+    },
+    {
+      "cells_per_donor_label": "100",
+      "method": "pb_limma",
+      "n_tests": 105,
+      "median_n_fdr": 0.0,
+      "mean_n_fdr": 0.37142857142857144,
+      "min_n_fdr": 0,
+      "max_n_fdr": 10,
+      "mean_frac_nominal": 0.04650625045162223
+    },
+    {
+      "cells_per_donor_label": "all",
+      "method": "cell_welch",
+      "n_tests": 35,
+      "median_n_fdr": 286.0,
+      "mean_n_fdr": 296.0857142857143,
+      "min_n_fdr": 125,
+      "max_n_fdr": 544,
+      "mean_frac_nominal": 0.1533588650432353
+    },
+    {
+      "cells_per_donor_label": "all",
+      "method": "cell_wilcoxon",
+      "n_tests": 35,
+      "median_n_fdr": 283.0,
+      "mean_n_fdr": 325.2,
+      "min_n_fdr": 128,
+      "max_n_fdr": 729,
+      "mean_frac_nominal": 0.16308018402100347
+    },
+    {
+      "cells_per_donor_label": "all",
+      "method": "pb_edger_ql",
+      "n_tests": 35,
+      "median_n_fdr": 0.0,
+      "mean_n_fdr": 0.4857142857142857,
+      "min_n_fdr": 0,
+      "max_n_fdr": 16,
+      "mean_frac_nominal": 0.046347279427704315
+    },
+    {
+      "cells_per_donor_label": "all",
+      "method": "pb_limma",
+      "n_tests": 35,
+      "median_n_fdr": 0.0,
+      "mean_n_fdr": 0.2571428571428571,
+      "min_n_fdr": 0,
+      "max_n_fdr": 9,
+      "mean_frac_nominal": 0.04311486860804008
+    }
+  ]
+}

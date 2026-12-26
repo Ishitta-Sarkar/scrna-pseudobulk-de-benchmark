@@ -1,0 +1,61 @@
+cell_type,method_1,method_2,n_genes,spearman_rho,pearson_r
+B cells,cell_welch,cell_wilcoxon,3519,0.9999999999999999,1.0
+B cells,cell_welch,pb_edger_ql_paired,3519,0.90378028947087,0.7642999852558202
+B cells,cell_welch,pb_edger_ql_unpaired,3519,0.898182334894243,0.7617774851180651
+B cells,cell_welch,pb_limma_paired,3519,0.8063681917713121,0.726868774342528
+B cells,cell_welch,pb_limma_unpaired,3519,0.8063681917713121,0.7268687743425278
+B cells,cell_wilcoxon,pb_edger_ql_paired,3519,0.90378028947087,0.7642999852558202
+B cells,cell_wilcoxon,pb_edger_ql_unpaired,3519,0.898182334894243,0.7617774851180651
+B cells,cell_wilcoxon,pb_limma_paired,3519,0.8063681917713121,0.726868774342528
+B cells,cell_wilcoxon,pb_limma_unpaired,3519,0.8063681917713121,0.7268687743425278
+B cells,pb_edger_ql_paired,pb_edger_ql_unpaired,3519,0.997118581139624,0.9984977889594121
+B cells,pb_edger_ql_paired,pb_limma_paired,3519,0.8818388580256662,0.9546106132792591
+B cells,pb_edger_ql_paired,pb_limma_unpaired,3519,0.8818388580256662,0.9546106132792591
+B cells,pb_edger_ql_unpaired,pb_limma_paired,3519,0.8877333681935226,0.9554271038795867
+B cells,pb_edger_ql_unpaired,pb_limma_unpaired,3519,0.8877333681935226,0.9554271038795868
+B cells,pb_limma_paired,pb_limma_unpaired,3519,0.9999999999999999,1.0
+CD14+ Monocytes,cell_welch,cell_wilcoxon,5395,0.9999999999999999,1.0
+CD14+ Monocytes,cell_welch,pb_edger_ql_paired,5395,0.8330840083629164,0.6443954818737021
+CD14+ Monocytes,cell_welch,pb_edger_ql_unpaired,5395,0.8321941946081944,0.6388850369805213
+CD14+ Monocytes,cell_welch,pb_limma_paired,5395,0.8150649238655374,0.6443718373997062
+CD14+ Monocytes,cell_welch,pb_limma_unpaired,5395,0.8150649238655374,0.6443718373997063
+CD14+ Monocytes,cell_wilcoxon,pb_edger_ql_paired,5395,0.8330840083629164,0.6443954818737021
+CD14+ Monocytes,cell_wilcoxon,pb_edger_ql_unpaired,5395,0.8321941946081944,0.6388850369805213
+CD14+ Monocytes,cell_wilcoxon,pb_limma_paired,5395,0.8150649238655374,0.6443718373997062
+CD14+ Monocytes,cell_wilcoxon,pb_limma_unpaired,5395,0.8150649238655374,0.6443718373997063
+CD14+ Monocytes,pb_edger_ql_paired,pb_edger_ql_unpaired,5395,0.999222547763096,0.9995603470493204
+CD14+ Monocytes,pb_edger_ql_paired,pb_limma_paired,5395,0.9871615878118031,0.9921451070174366
+CD14+ Monocytes,pb_edger_ql_paired,pb_limma_unpaired,5395,0.9871615878118031,0.9921451070174366
+CD14+ Monocytes,pb_edger_ql_unpaired,pb_limma_paired,5395,0.9874001678529684,0.9919180034225537
+CD14+ Monocytes,pb_edger_ql_unpaired,pb_limma_unpaired,5395,0.9874001678529684,0.9919180034225537
+CD14+ Monocytes,pb_limma_paired,pb_limma_unpaired,5395,0.9999999999999999,0.9999999999999999
+CD4 T cells,cell_welch,cell_wilcoxon,6789,0.9999999999999999,1.0
+CD4 T cells,cell_welch,pb_edger_ql_paired,6789,0.8622631155498865,0.6498834603973976
+CD4 T cells,cell_welch,pb_edger_ql_unpaired,6789,0.8589322754166407,0.6478921400152586
+CD4 T cells,cell_welch,pb_limma_paired,6789,0.769366476762115,0.6133691925815429
+CD4 T cells,cell_welch,pb_limma_unpaired,6789,0.769366476762115,0.6133691925815431
+CD4 T cells,cell_wilcoxon,pb_edger_ql_paired,6789,0.8622631155498865,0.6498834603973976
+CD4 T cells,cell_wilcoxon,pb_edger_ql_unpaired,6789,0.8589322754166407,0.6478921400152586
+CD4 T cells,cell_wilcoxon,pb_limma_paired,6789,0.769366476762115,0.6133691925815429
+CD4 T cells,cell_wilcoxon,pb_limma_unpaired,6789,0.769366476762115,0.6133691925815431
+CD4 T cells,pb_edger_ql_paired,pb_edger_ql_unpaired,6789,0.9965062318496588,0.9989831420545363
+CD4 T cells,pb_edger_ql_paired,pb_limma_paired,6789,0.87882337469578,0.9495394755004877
+CD4 T cells,pb_edger_ql_paired,pb_limma_unpaired,6789,0.87882337469578,0.9495394755004877
+CD4 T cells,pb_edger_ql_unpaired,pb_limma_paired,6789,0.8939663826678856,0.9542510252848656
+CD4 T cells,pb_edger_ql_unpaired,pb_limma_unpaired,6789,0.8939663826678856,0.9542510252848657
+CD4 T cells,pb_limma_paired,pb_limma_unpaired,6789,0.9999999999999999,1.0
+FCGR3A+ Monocytes,cell_welch,cell_wilcoxon,3237,0.9999999999999999,1.0
+FCGR3A+ Monocytes,cell_welch,pb_edger_ql_paired,3237,0.8815688177636559,0.754552677385225
+FCGR3A+ Monocytes,cell_welch,pb_edger_ql_unpaired,3237,0.8817763019110256,0.7509308636096382
+FCGR3A+ Monocytes,cell_welch,pb_limma_paired,3237,0.8460225293796254,0.7345853617649336
+FCGR3A+ Monocytes,cell_welch,pb_limma_unpaired,3237,0.8460225293796254,0.7345853617649336
+FCGR3A+ Monocytes,cell_wilcoxon,pb_edger_ql_paired,3237,0.8815688177636559,0.754552677385225
+FCGR3A+ Monocytes,cell_wilcoxon,pb_edger_ql_unpaired,3237,0.8817763019110256,0.7509308636096382
+FCGR3A+ Monocytes,cell_wilcoxon,pb_limma_paired,3237,0.8460225293796254,0.7345853617649336
+FCGR3A+ Monocytes,cell_wilcoxon,pb_limma_unpaired,3237,0.8460225293796254,0.7345853617649336
+FCGR3A+ Monocytes,pb_edger_ql_paired,pb_edger_ql_unpaired,3237,0.9969798454513243,0.9986978648953658
+FCGR3A+ Monocytes,pb_edger_ql_paired,pb_limma_paired,3237,0.9629312316613222,0.9813082128192343
+FCGR3A+ Monocytes,pb_edger_ql_paired,pb_limma_unpaired,3237,0.9629312316613222,0.9813082128192344
+FCGR3A+ Monocytes,pb_edger_ql_unpaired,pb_limma_paired,3237,0.9644064568237645,0.9812313061058147
+FCGR3A+ Monocytes,pb_edger_ql_unpaired,pb_limma_unpaired,3237,0.9644064568237645,0.9812313061058147
+FCGR3A+ Monocytes,pb_limma_paired,pb_limma_unpaired,3237,0.9999999999999999,0.9999999999999999

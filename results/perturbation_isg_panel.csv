@@ -1,0 +1,289 @@
+cell_type,method,design,gene_id,gene_symbol,log2fc,pvalue,fdr,is_isg_panel
+B cells,cell_welch,cells pooled across donors,ENSG00000089127,OAS1,2.02586,5.58512e-193,1.09189e-190,True
+B cells,cell_welch,cells pooled across donors,ENSG00000115415,STAT1,0.883692,5.13623e-63,2.61948e-61,True
+B cells,cell_welch,cells pooled across donors,ENSG00000117228,GBP1,2.04215,6.4146e-185,1.12865e-182,True
+B cells,cell_welch,cells pooled across donors,ENSG00000119917,IFIT3,4.41887,0,0,True
+B cells,cell_welch,cells pooled across donors,ENSG00000119922,IFIT2,2.91176,1.465e-296,5.15532e-294,True
+B cells,cell_welch,cells pooled across donors,ENSG00000126709,IFI6,4.25898,0,0,True
+B cells,cell_welch,cells pooled across donors,ENSG00000134321,RSAD2,1.35188,1.11319e-123,1.3508e-121,True
+B cells,cell_welch,cells pooled across donors,ENSG00000157601,MX1,3.51783,0,0,True
+B cells,cell_welch,cells pooled across donors,ENSG00000169245,CXCL10,3.30057,3.22998e-226,8.11878e-224,True
+B cells,cell_welch,cells pooled across donors,ENSG00000185507,IRF7,2.79887,1.41354e-304,6.2178e-302,True
+B cells,cell_welch,cells pooled across donors,ENSG00000185745,IFIT1,3.67386,0,0,True
+B cells,cell_welch,cells pooled across donors,ENSG00000187608,ISG15,5.65903,0,0,True
+B cells,cell_wilcoxon,cells pooled across donors,ENSG00000089127,OAS1,2.02586,1.85783e-183,3.63207e-181,True
+B cells,cell_wilcoxon,cells pooled across donors,ENSG00000115415,STAT1,0.883692,8.30112e-63,4.11432e-61,True
+B cells,cell_wilcoxon,cells pooled across donors,ENSG00000117228,GBP1,2.04215,4.77185e-173,8.39608e-171,True
+B cells,cell_wilcoxon,cells pooled across donors,ENSG00000119917,IFIT3,4.41887,0,0,True
+B cells,cell_wilcoxon,cells pooled across donors,ENSG00000119922,IFIT2,2.91176,2.78941e-272,1.22699e-269,True
+B cells,cell_wilcoxon,cells pooled across donors,ENSG00000126709,IFI6,4.25898,0,0,True
+B cells,cell_wilcoxon,cells pooled across donors,ENSG00000134321,RSAD2,1.35188,3.09035e-128,4.18268e-126,True
+B cells,cell_wilcoxon,cells pooled across donors,ENSG00000157601,MX1,3.51783,0,0,True
+B cells,cell_wilcoxon,cells pooled across donors,ENSG00000169245,CXCL10,3.30057,4.86329e-235,1.31646e-232,True
+B cells,cell_wilcoxon,cells pooled across donors,ENSG00000185507,IRF7,2.79887,3.97782e-247,1.16649e-244,True
+B cells,cell_wilcoxon,cells pooled across donors,ENSG00000185745,IFIT1,3.67386,0,0,True
+B cells,cell_wilcoxon,cells pooled across donors,ENSG00000187608,ISG15,5.65903,0,0,True
+B cells,pb_edger_ql_paired,~ donor + condition,ENSG00000089127,OAS1,4.42921,2.87392e-17,4.59697e-15,True
+B cells,pb_edger_ql_paired,~ donor + condition,ENSG00000115415,STAT1,2.89733,2.33211e-13,1.24344e-11,True
+B cells,pb_edger_ql_paired,~ donor + condition,ENSG00000117228,GBP1,3.95808,3.05664e-18,7.68309e-16,True
+B cells,pb_edger_ql_paired,~ donor + condition,ENSG00000119917,IFIT3,6.8653,3.8659e-21,2.26735e-18,True
+B cells,pb_edger_ql_paired,~ donor + condition,ENSG00000119922,IFIT2,6.32139,1.82603e-20,9.17969e-18,True
+B cells,pb_edger_ql_paired,~ donor + condition,ENSG00000126709,IFI6,5.75118,1.69988e-17,2.84851e-15,True
+B cells,pb_edger_ql_paired,~ donor + condition,ENSG00000134321,RSAD2,7.03093,1.90287e-21,1.33924e-18,True
+B cells,pb_edger_ql_paired,~ donor + condition,ENSG00000157601,MX1,4.7754,4.42747e-16,5.02589e-14,True
+B cells,pb_edger_ql_paired,~ donor + condition,ENSG00000169245,CXCL10,8.77498,1.39326e-21,1.22572e-18,True
+B cells,pb_edger_ql_paired,~ donor + condition,ENSG00000185507,IRF7,3.70411,7.90943e-19,2.14102e-16,True
+B cells,pb_edger_ql_paired,~ donor + condition,ENSG00000185745,IFIT1,6.49885,9.76723e-20,3.43709e-17,True
+B cells,pb_edger_ql_paired,~ donor + condition,ENSG00000187608,ISG15,5.5331,2.35731e-23,4.14769e-20,True
+B cells,pb_edger_ql_unpaired,~ condition,ENSG00000089127,OAS1,4.44986,5.31104e-18,9.83661e-16,True
+B cells,pb_edger_ql_unpaired,~ condition,ENSG00000115415,STAT1,2.95605,1.67903e-11,6.09123e-10,True
+B cells,pb_edger_ql_unpaired,~ condition,ENSG00000117228,GBP1,3.89336,2.39457e-16,2.71823e-14,True
+B cells,pb_edger_ql_unpaired,~ condition,ENSG00000119917,IFIT3,6.84714,7.70301e-23,9.03563e-20,True
+B cells,pb_edger_ql_unpaired,~ condition,ENSG00000119922,IFIT2,6.38079,4.7923e-22,3.319e-19,True
+B cells,pb_edger_ql_unpaired,~ condition,ENSG00000126709,IFI6,5.62151,1.4647e-17,2.06171e-15,True
+B cells,pb_edger_ql_unpaired,~ condition,ENSG00000134321,RSAD2,7.04891,1.5708e-21,7.89664e-19,True
+B cells,pb_edger_ql_unpaired,~ condition,ENSG00000157601,MX1,4.66269,2.04285e-15,1.7972e-13,True
+B cells,pb_edger_ql_unpaired,~ condition,ENSG00000169245,CXCL10,8.7989,1.88903e-19,5.58784e-17,True
+B cells,pb_edger_ql_unpaired,~ condition,ENSG00000185507,IRF7,3.67738,8.12882e-19,1.68267e-16,True
+B cells,pb_edger_ql_unpaired,~ condition,ENSG00000185745,IFIT1,6.4423,8.32345e-21,3.25447e-18,True
+B cells,pb_edger_ql_unpaired,~ condition,ENSG00000187608,ISG15,5.49243,1.5453e-23,2.71896e-20,True
+B cells,pb_limma_paired,~ donor + condition,ENSG00000089127,OAS1,5.02415,3.95905e-08,2.24708e-06,True
+B cells,pb_limma_paired,~ donor + condition,ENSG00000115415,STAT1,3.40649,3.47471e-05,0.000582263,True
+B cells,pb_limma_paired,~ donor + condition,ENSG00000117228,GBP1,4.38519,1.69113e-07,6.91986e-06,True
+B cells,pb_limma_paired,~ donor + condition,ENSG00000119917,IFIT3,7.7107,1.30418e-09,1.29979e-07,True
+B cells,pb_limma_paired,~ donor + condition,ENSG00000119922,IFIT2,7.24554,1.57352e-09,1.49654e-07,True
+B cells,pb_limma_paired,~ donor + condition,ENSG00000126709,IFI6,6.61924,4.26067e-09,3.25941e-07,True
+B cells,pb_limma_paired,~ donor + condition,ENSG00000134321,RSAD2,6.95074,4.18184e-11,1.22632e-08,True
+B cells,pb_limma_paired,~ donor + condition,ENSG00000157601,MX1,6.0905,2.83909e-07,1.01947e-05,True
+B cells,pb_limma_paired,~ donor + condition,ENSG00000169245,CXCL10,8.86102,8.26095e-10,1.00242e-07,True
+B cells,pb_limma_paired,~ donor + condition,ENSG00000185507,IRF7,3.77526,1.49945e-12,8.79427e-10,True
+B cells,pb_limma_paired,~ donor + condition,ENSG00000185745,IFIT1,7.33226,5.47481e-09,3.93181e-07,True
+B cells,pb_limma_paired,~ donor + condition,ENSG00000187608,ISG15,5.56485,2.17714e-14,3.83067e-11,True
+B cells,pb_limma_unpaired,~ condition,ENSG00000089127,OAS1,5.02415,2.50999e-09,1.3801e-07,True
+B cells,pb_limma_unpaired,~ condition,ENSG00000115415,STAT1,3.40649,2.27343e-06,5.29814e-05,True
+B cells,pb_limma_unpaired,~ condition,ENSG00000117228,GBP1,4.38519,5.86387e-08,2.12732e-06,True
+B cells,pb_limma_unpaired,~ condition,ENSG00000119917,IFIT3,7.7107,4.83856e-12,6.45504e-10,True
+B cells,pb_limma_unpaired,~ condition,ENSG00000119922,IFIT2,7.24554,9.51252e-12,1.04608e-09,True
+B cells,pb_limma_unpaired,~ condition,ENSG00000126709,IFI6,6.61924,2.02821e-10,1.49454e-08,True
+B cells,pb_limma_unpaired,~ condition,ENSG00000134321,RSAD2,6.95074,8.7204e-15,3.40968e-12,True
+B cells,pb_limma_unpaired,~ condition,ENSG00000157601,MX1,6.0905,5.01797e-08,1.8394e-06,True
+B cells,pb_limma_unpaired,~ condition,ENSG00000169245,CXCL10,8.86102,1.14539e-12,1.76112e-10,True
+B cells,pb_limma_unpaired,~ condition,ENSG00000185507,IRF7,3.77526,8.49101e-15,3.40968e-12,True
+B cells,pb_limma_unpaired,~ condition,ENSG00000185745,IFIT1,7.33226,1.40088e-10,1.07167e-08,True
+B cells,pb_limma_unpaired,~ condition,ENSG00000187608,ISG15,5.56485,8.74441e-18,1.02572e-14,True
+CD14+ Monocytes,cell_welch,cells pooled across donors,ENSG00000089127,OAS1,3.16033,0,0,True
+CD14+ Monocytes,cell_welch,cells pooled across donors,ENSG00000115415,STAT1,0.830798,1.41625e-124,3.45731e-123,True
+CD14+ Monocytes,cell_welch,cells pooled across donors,ENSG00000117228,GBP1,2.55123,0,0,True
+CD14+ Monocytes,cell_welch,cells pooled across donors,ENSG00000119917,IFIT3,4.90357,0,0,True
+CD14+ Monocytes,cell_welch,cells pooled across donors,ENSG00000119922,IFIT2,4.4599,0,0,True
+CD14+ Monocytes,cell_welch,cells pooled across donors,ENSG00000126709,IFI6,4.00501,0,0,True
+CD14+ Monocytes,cell_welch,cells pooled across donors,ENSG00000134321,RSAD2,4.93161,0,0,True
+CD14+ Monocytes,cell_welch,cells pooled across donors,ENSG00000157601,MX1,3.58031,0,0,True
+CD14+ Monocytes,cell_welch,cells pooled across donors,ENSG00000169245,CXCL10,7.08039,0,0,True
+CD14+ Monocytes,cell_welch,cells pooled across donors,ENSG00000185507,IRF7,2.74293,0,0,True
+CD14+ Monocytes,cell_welch,cells pooled across donors,ENSG00000185745,IFIT1,4.72006,0,0,True
+CD14+ Monocytes,cell_welch,cells pooled across donors,ENSG00000187608,ISG15,7.76566,0,0,True
+CD14+ Monocytes,cell_wilcoxon,cells pooled across donors,ENSG00000089127,OAS1,3.16033,0,0,True
+CD14+ Monocytes,cell_wilcoxon,cells pooled across donors,ENSG00000115415,STAT1,0.830798,1.68045e-124,3.97634e-123,True
+CD14+ Monocytes,cell_wilcoxon,cells pooled across donors,ENSG00000117228,GBP1,2.55123,0,0,True
+CD14+ Monocytes,cell_wilcoxon,cells pooled across donors,ENSG00000119917,IFIT3,4.90357,0,0,True
+CD14+ Monocytes,cell_wilcoxon,cells pooled across donors,ENSG00000119922,IFIT2,4.4599,0,0,True
+CD14+ Monocytes,cell_wilcoxon,cells pooled across donors,ENSG00000126709,IFI6,4.00501,0,0,True
+CD14+ Monocytes,cell_wilcoxon,cells pooled across donors,ENSG00000134321,RSAD2,4.93161,0,0,True
+CD14+ Monocytes,cell_wilcoxon,cells pooled across donors,ENSG00000157601,MX1,3.58031,0,0,True
+CD14+ Monocytes,cell_wilcoxon,cells pooled across donors,ENSG00000169245,CXCL10,7.08039,0,0,True
+CD14+ Monocytes,cell_wilcoxon,cells pooled across donors,ENSG00000185507,IRF7,2.74293,0,0,True
+CD14+ Monocytes,cell_wilcoxon,cells pooled across donors,ENSG00000185745,IFIT1,4.72006,0,0,True
+CD14+ Monocytes,cell_wilcoxon,cells pooled across donors,ENSG00000187608,ISG15,7.76566,0,0,True
+CD14+ Monocytes,pb_edger_ql_paired,~ donor + condition,ENSG00000089127,OAS1,5.01018,2.59408e-12,7.14648e-11,True
+CD14+ Monocytes,pb_edger_ql_paired,~ donor + condition,ENSG00000115415,STAT1,2.30413,1.83823e-11,3.5932e-10,True
+CD14+ Monocytes,pb_edger_ql_paired,~ donor + condition,ENSG00000117228,GBP1,3.4087,8.13321e-14,5.10217e-12,True
+CD14+ Monocytes,pb_edger_ql_paired,~ donor + condition,ENSG00000119917,IFIT3,7.5357,2.1389e-14,2.03869e-12,True
+CD14+ Monocytes,pb_edger_ql_paired,~ donor + condition,ENSG00000119922,IFIT2,8.00131,2.27401e-14,2.07937e-12,True
+CD14+ Monocytes,pb_edger_ql_paired,~ donor + condition,ENSG00000126709,IFI6,4.80015,2.05034e-10,2.87313e-09,True
+CD14+ Monocytes,pb_edger_ql_paired,~ donor + condition,ENSG00000134321,RSAD2,7.6748,7.7832e-13,2.91566e-11,True
+CD14+ Monocytes,pb_edger_ql_paired,~ donor + condition,ENSG00000157601,MX1,5.89905,1.36307e-12,4.32574e-11,True
+CD14+ Monocytes,pb_edger_ql_paired,~ donor + condition,ENSG00000169245,CXCL10,9.18948,3.47754e-12,8.80814e-11,True
+CD14+ Monocytes,pb_edger_ql_paired,~ donor + condition,ENSG00000185507,IRF7,3.48643,1.61433e-15,3.34973e-13,True
+CD14+ Monocytes,pb_edger_ql_paired,~ donor + condition,ENSG00000185745,IFIT1,8.00306,2.52748e-14,2.16241e-12,True
+CD14+ Monocytes,pb_edger_ql_paired,~ donor + condition,ENSG00000187608,ISG15,7.64994,1.80413e-12,5.4376e-11,True
+CD14+ Monocytes,pb_edger_ql_unpaired,~ condition,ENSG00000089127,OAS1,4.80778,1.10247e-12,3.09783e-11,True
+CD14+ Monocytes,pb_edger_ql_unpaired,~ condition,ENSG00000115415,STAT1,2.2573,4.96716e-12,1.1355e-10,True
+CD14+ Monocytes,pb_edger_ql_unpaired,~ condition,ENSG00000117228,GBP1,3.37562,6.46261e-15,4.64877e-13,True
+CD14+ Monocytes,pb_edger_ql_unpaired,~ condition,ENSG00000119917,IFIT3,7.42958,6.99682e-16,9.93365e-14,True
+CD14+ Monocytes,pb_edger_ql_unpaired,~ condition,ENSG00000119922,IFIT2,7.90037,1.97397e-15,1.97214e-13,True
+CD14+ Monocytes,pb_edger_ql_unpaired,~ condition,ENSG00000126709,IFI6,4.51564,6.69292e-11,1.14267e-09,True
+CD14+ Monocytes,pb_edger_ql_unpaired,~ condition,ENSG00000134321,RSAD2,7.47054,1.11486e-13,4.59134e-12,True
+CD14+ Monocytes,pb_edger_ql_unpaired,~ condition,ENSG00000157601,MX1,5.74125,1.7866e-13,6.64737e-12,True
+CD14+ Monocytes,pb_edger_ql_unpaired,~ condition,ENSG00000169245,CXCL10,8.81485,9.00421e-13,2.61171e-11,True
+CD14+ Monocytes,pb_edger_ql_unpaired,~ condition,ENSG00000185507,IRF7,3.44122,1.16167e-16,2.2383e-14,True
+CD14+ Monocytes,pb_edger_ql_unpaired,~ condition,ENSG00000185745,IFIT1,7.88414,2.47336e-15,2.30706e-13,True
+CD14+ Monocytes,pb_edger_ql_unpaired,~ condition,ENSG00000187608,ISG15,7.23445,3.5462e-13,1.1595e-11,True
+CD14+ Monocytes,pb_limma_paired,~ donor + condition,ENSG00000089127,OAS1,5.24489,4.25094e-11,1.43336e-09,True
+CD14+ Monocytes,pb_limma_paired,~ donor + condition,ENSG00000115415,STAT1,2.35351,2.31472e-10,5.35961e-09,True
+CD14+ Monocytes,pb_limma_paired,~ donor + condition,ENSG00000117228,GBP1,3.41309,1.29603e-12,1.54538e-10,True
+CD14+ Monocytes,pb_limma_paired,~ donor + condition,ENSG00000119917,IFIT3,7.90834,1.32916e-12,1.54538e-10,True
+CD14+ Monocytes,pb_limma_paired,~ donor + condition,ENSG00000119922,IFIT2,8.78358,8.84708e-11,2.5641e-09,True
+CD14+ Monocytes,pb_limma_paired,~ donor + condition,ENSG00000126709,IFI6,5.01437,1.28509e-09,2.1202e-08,True
+CD14+ Monocytes,pb_limma_paired,~ donor + condition,ENSG00000134321,RSAD2,8.55812,5.32876e-10,1.0052e-08,True
+CD14+ Monocytes,pb_limma_paired,~ donor + condition,ENSG00000157601,MX1,6.32218,1.30354e-10,3.44735e-09,True
+CD14+ Monocytes,pb_limma_paired,~ donor + condition,ENSG00000169245,CXCL10,10.0107,1.53985e-10,3.95595e-09,True
+CD14+ Monocytes,pb_limma_paired,~ donor + condition,ENSG00000185507,IRF7,3.48963,2.97524e-14,2.00642e-11,True
+CD14+ Monocytes,pb_limma_paired,~ donor + condition,ENSG00000185745,IFIT1,8.84879,1.05827e-10,2.94297e-09,True
+CD14+ Monocytes,pb_limma_paired,~ donor + condition,ENSG00000187608,ISG15,7.72319,2.69638e-12,2.2364e-10,True
+CD14+ Monocytes,pb_limma_unpaired,~ condition,ENSG00000089127,OAS1,5.24489,2.19251e-12,9.16946e-11,True
+CD14+ Monocytes,pb_limma_unpaired,~ condition,ENSG00000115415,STAT1,2.35351,1.97617e-11,5.52405e-10,True
+CD14+ Monocytes,pb_limma_unpaired,~ condition,ENSG00000117228,GBP1,3.41309,1.17274e-14,1.68879e-12,True
+CD14+ Monocytes,pb_limma_unpaired,~ condition,ENSG00000119917,IFIT3,7.90834,6.31263e-15,1.0986e-12,True
+CD14+ Monocytes,pb_limma_unpaired,~ condition,ENSG00000119922,IFIT2,8.78358,2.27217e-12,9.42952e-11,True
+CD14+ Monocytes,pb_limma_unpaired,~ condition,ENSG00000126709,IFI6,5.01437,8.50504e-11,1.89606e-09,True
+CD14+ Monocytes,pb_limma_unpaired,~ condition,ENSG00000134321,RSAD2,8.55812,4.55461e-11,1.11692e-09,True
+CD14+ Monocytes,pb_limma_unpaired,~ condition,ENSG00000157601,MX1,6.32218,5.93507e-12,2.02656e-10,True
+CD14+ Monocytes,pb_limma_unpaired,~ condition,ENSG00000169245,CXCL10,10.0107,8.6486e-12,2.74466e-10,True
+CD14+ Monocytes,pb_limma_unpaired,~ condition,ENSG00000185507,IRF7,3.48963,1.31046e-16,6.27932e-14,True
+CD14+ Monocytes,pb_limma_unpaired,~ condition,ENSG00000185745,IFIT1,8.84879,4.81573e-12,1.67618e-10,True
+CD14+ Monocytes,pb_limma_unpaired,~ condition,ENSG00000187608,ISG15,7.72319,1.39503e-14,1.79195e-12,True
+CD4 T cells,cell_welch,cells pooled across donors,ENSG00000089127,OAS1,2.00394,0,0,True
+CD4 T cells,cell_welch,cells pooled across donors,ENSG00000115415,STAT1,1.15749,0,0,True
+CD4 T cells,cell_welch,cells pooled across donors,ENSG00000117228,GBP1,1.39651,0,0,True
+CD4 T cells,cell_welch,cells pooled across donors,ENSG00000119917,IFIT3,3.54462,0,0,True
+CD4 T cells,cell_welch,cells pooled across donors,ENSG00000119922,IFIT2,2.28028,0,0,True
+CD4 T cells,cell_welch,cells pooled across donors,ENSG00000126709,IFI6,3.95973,0,0,True
+CD4 T cells,cell_welch,cells pooled across donors,ENSG00000134321,RSAD2,1.76523,0,0,True
+CD4 T cells,cell_welch,cells pooled across donors,ENSG00000157601,MX1,2.90073,0,0,True
+CD4 T cells,cell_welch,cells pooled across donors,ENSG00000169245,CXCL10,0.890511,3.79085e-287,6.27709e-285,True
+CD4 T cells,cell_welch,cells pooled across donors,ENSG00000185507,IRF7,1.73026,0,0,True
+CD4 T cells,cell_welch,cells pooled across donors,ENSG00000185745,IFIT1,3.1989,0,0,True
+CD4 T cells,cell_welch,cells pooled across donors,ENSG00000187608,ISG15,4.97124,0,0,True
+CD4 T cells,cell_wilcoxon,cells pooled across donors,ENSG00000089127,OAS1,2.00394,0,0,True
+CD4 T cells,cell_wilcoxon,cells pooled across donors,ENSG00000115415,STAT1,1.15749,0,0,True
+CD4 T cells,cell_wilcoxon,cells pooled across donors,ENSG00000117228,GBP1,1.39651,0,0,True
+CD4 T cells,cell_wilcoxon,cells pooled across donors,ENSG00000119917,IFIT3,3.54462,0,0,True
+CD4 T cells,cell_wilcoxon,cells pooled across donors,ENSG00000119922,IFIT2,2.28028,0,0,True
+CD4 T cells,cell_wilcoxon,cells pooled across donors,ENSG00000126709,IFI6,3.95973,0,0,True
+CD4 T cells,cell_wilcoxon,cells pooled across donors,ENSG00000134321,RSAD2,1.76523,0,0,True
+CD4 T cells,cell_wilcoxon,cells pooled across donors,ENSG00000157601,MX1,2.90073,0,0,True
+CD4 T cells,cell_wilcoxon,cells pooled across donors,ENSG00000169245,CXCL10,0.890511,1.86772e-301,3.52221e-299,True
+CD4 T cells,cell_wilcoxon,cells pooled across donors,ENSG00000185507,IRF7,1.73026,0,0,True
+CD4 T cells,cell_wilcoxon,cells pooled across donors,ENSG00000185745,IFIT1,3.1989,0,0,True
+CD4 T cells,cell_wilcoxon,cells pooled across donors,ENSG00000187608,ISG15,4.97124,0,0,True
+CD4 T cells,pb_edger_ql_paired,~ donor + condition,ENSG00000089127,OAS1,5.04275,1.45327e-22,3.40215e-20,True
+CD4 T cells,pb_edger_ql_paired,~ donor + condition,ENSG00000115415,STAT1,3.98158,6.87388e-23,1.85299e-20,True
+CD4 T cells,pb_edger_ql_paired,~ donor + condition,ENSG00000117228,GBP1,3.75276,3.23684e-25,2.19749e-22,True
+CD4 T cells,pb_edger_ql_paired,~ donor + condition,ENSG00000119917,IFIT3,6.70215,5.54424e-24,1.98104e-21,True
+CD4 T cells,pb_edger_ql_paired,~ donor + condition,ENSG00000119922,IFIT2,5.90871,1.59859e-22,3.61762e-20,True
+CD4 T cells,pb_edger_ql_paired,~ donor + condition,ENSG00000126709,IFI6,5.64847,7.57412e-28,1.28552e-24,True
+CD4 T cells,pb_edger_ql_paired,~ donor + condition,ENSG00000134321,RSAD2,5.73112,2.28432e-19,2.24757e-17,True
+CD4 T cells,pb_edger_ql_paired,~ donor + condition,ENSG00000157601,MX1,4.76457,3.21938e-26,3.64273e-23,True
+CD4 T cells,pb_edger_ql_paired,~ donor + condition,ENSG00000169245,CXCL10,7.8017,1.04431e-30,7.08985e-27,True
+CD4 T cells,pb_edger_ql_paired,~ donor + condition,ENSG00000185507,IRF7,3.44971,6.60763e-25,4.05017e-22,True
+CD4 T cells,pb_edger_ql_paired,~ donor + condition,ENSG00000185745,IFIT1,6.72463,1.02702e-26,1.39449e-23,True
+CD4 T cells,pb_edger_ql_paired,~ donor + condition,ENSG00000187608,ISG15,5.03633,1.14564e-24,5.55554e-22,True
+CD4 T cells,pb_edger_ql_unpaired,~ condition,ENSG00000089127,OAS1,5.04313,2.62502e-17,3.96028e-15,True
+CD4 T cells,pb_edger_ql_unpaired,~ condition,ENSG00000115415,STAT1,3.89906,2.78132e-18,6.92391e-16,True
+CD4 T cells,pb_edger_ql_unpaired,~ condition,ENSG00000117228,GBP1,3.75962,3.66764e-21,3.11245e-18,True
+CD4 T cells,pb_edger_ql_unpaired,~ condition,ENSG00000119917,IFIT3,6.61422,3.4539e-18,7.32766e-16,True
+CD4 T cells,pb_edger_ql_unpaired,~ condition,ENSG00000119922,IFIT2,5.82166,4.38424e-17,6.3329e-15,True
+CD4 T cells,pb_edger_ql_unpaired,~ condition,ENSG00000126709,IFI6,5.61538,8.3324e-23,5.06729e-19,True
+CD4 T cells,pb_edger_ql_unpaired,~ condition,ENSG00000134321,RSAD2,5.69564,1.48131e-14,1.34088e-12,True
+CD4 T cells,pb_edger_ql_unpaired,~ condition,ENSG00000157601,MX1,4.73948,7.60616e-20,2.87559e-17,True
+CD4 T cells,pb_edger_ql_unpaired,~ condition,ENSG00000169245,CXCL10,7.86323,3.38751e-22,7.66594e-19,True
+CD4 T cells,pb_edger_ql_unpaired,~ condition,ENSG00000185507,IRF7,3.4432,1.8722e-20,1.04926e-17,True
+CD4 T cells,pb_edger_ql_unpaired,~ condition,ENSG00000185745,IFIT1,6.66876,2.37437e-20,1.1514e-17,True
+CD4 T cells,pb_edger_ql_unpaired,~ condition,ENSG00000187608,ISG15,4.94979,1.51912e-17,2.51545e-15,True
+CD4 T cells,pb_limma_paired,~ donor + condition,ENSG00000089127,OAS1,5.41718,1.12528e-11,1.10718e-09,True
+CD4 T cells,pb_limma_paired,~ donor + condition,ENSG00000115415,STAT1,3.99633,2.21283e-13,4.41851e-11,True
+CD4 T cells,pb_limma_paired,~ donor + condition,ENSG00000117228,GBP1,3.90103,3.96574e-15,2.15823e-12,True
+CD4 T cells,pb_limma_paired,~ donor + condition,ENSG00000119917,IFIT3,7.11573,1.97704e-13,4.1913e-11,True
+CD4 T cells,pb_limma_paired,~ donor + condition,ENSG00000119922,IFIT2,6.13219,2.68276e-13,4.79296e-11,True
+CD4 T cells,pb_limma_paired,~ donor + condition,ENSG00000126709,IFI6,5.6755,3.11334e-16,5.28412e-13,True
+CD4 T cells,pb_limma_paired,~ donor + condition,ENSG00000134321,RSAD2,7.36459,4.68046e-10,3.02136e-08,True
+CD4 T cells,pb_limma_paired,~ donor + condition,ENSG00000157601,MX1,4.99858,4.29336e-14,1.26729e-11,True
+CD4 T cells,pb_limma_paired,~ donor + condition,ENSG00000169245,CXCL10,8.05875,5.91907e-13,9.29213e-11,True
+CD4 T cells,pb_limma_paired,~ donor + condition,ENSG00000185507,IRF7,3.54533,2.06554e-15,1.4023e-12,True
+CD4 T cells,pb_limma_paired,~ donor + condition,ENSG00000185745,IFIT1,6.96708,2.29438e-14,7.78828e-12,True
+CD4 T cells,pb_limma_paired,~ donor + condition,ENSG00000187608,ISG15,5.09548,4.99194e-15,2.42074e-12,True
+CD4 T cells,pb_limma_unpaired,~ condition,ENSG00000089127,OAS1,5.41718,1.16059e-12,1.29168e-10,True
+CD4 T cells,pb_limma_unpaired,~ condition,ENSG00000115415,STAT1,3.99633,1.17477e-14,2.09882e-12,True
+CD4 T cells,pb_limma_unpaired,~ condition,ENSG00000117228,GBP1,3.90103,8.11809e-18,6.88921e-15,True
+CD4 T cells,pb_limma_unpaired,~ condition,ENSG00000119917,IFIT3,7.11573,6.82484e-15,1.28705e-12,True
+CD4 T cells,pb_limma_unpaired,~ condition,ENSG00000119922,IFIT2,6.13219,6.80532e-15,1.28705e-12,True
+CD4 T cells,pb_limma_unpaired,~ condition,ENSG00000126709,IFI6,5.6755,3.72347e-20,1.26393e-16,True
+CD4 T cells,pb_limma_unpaired,~ condition,ENSG00000134321,RSAD2,7.36459,7.88084e-11,6.14977e-09,True
+CD4 T cells,pb_limma_unpaired,~ condition,ENSG00000157601,MX1,4.99858,1.16735e-15,2.89978e-13,True
+CD4 T cells,pb_limma_unpaired,~ condition,ENSG00000169245,CXCL10,8.05875,4.11595e-15,8.46763e-13,True
+CD4 T cells,pb_limma_unpaired,~ condition,ENSG00000185507,IRF7,3.54533,1.01031e-17,7.62107e-15,True
+CD4 T cells,pb_limma_unpaired,~ condition,ENSG00000185745,IFIT1,6.96708,6.77958e-16,2.30133e-13,True
+CD4 T cells,pb_limma_unpaired,~ condition,ENSG00000187608,ISG15,5.09548,3.26864e-16,1.38692e-13,True
+FCGR3A+ Monocytes,cell_welch,cells pooled across donors,ENSG00000089127,OAS1,2.50613,3.7269e-188,6.03199e-186,True
+FCGR3A+ Monocytes,cell_welch,cells pooled across donors,ENSG00000115415,STAT1,0.572968,9.51397e-20,1.00643e-18,True
+FCGR3A+ Monocytes,cell_welch,cells pooled across donors,ENSG00000117228,GBP1,2.24115,6.74253e-123,6.06266e-121,True
+FCGR3A+ Monocytes,cell_welch,cells pooled across donors,ENSG00000119917,IFIT3,4.42204,0,0,True
+FCGR3A+ Monocytes,cell_welch,cells pooled across donors,ENSG00000119922,IFIT2,3.98888,0,0,True
+FCGR3A+ Monocytes,cell_welch,cells pooled across donors,ENSG00000126709,IFI6,3.76126,0,0,True
+FCGR3A+ Monocytes,cell_welch,cells pooled across donors,ENSG00000134321,RSAD2,3.7551,0,0,True
+FCGR3A+ Monocytes,cell_welch,cells pooled across donors,ENSG00000157601,MX1,3.51727,0,0,True
+FCGR3A+ Monocytes,cell_welch,cells pooled across donors,ENSG00000169245,CXCL10,6.01404,0,0,True
+FCGR3A+ Monocytes,cell_welch,cells pooled across donors,ENSG00000185507,IRF7,2.98092,7.6618e-265,1.65342e-262,True
+FCGR3A+ Monocytes,cell_welch,cells pooled across donors,ENSG00000185745,IFIT1,4.87922,0,0,True
+FCGR3A+ Monocytes,cell_welch,cells pooled across donors,ENSG00000187608,ISG15,6.82741,0,0,True
+FCGR3A+ Monocytes,cell_wilcoxon,cells pooled across donors,ENSG00000089127,OAS1,2.50613,6.64818e-155,1.02477e-152,True
+FCGR3A+ Monocytes,cell_wilcoxon,cells pooled across donors,ENSG00000115415,STAT1,0.572968,4.38641e-19,4.47912e-18,True
+FCGR3A+ Monocytes,cell_wilcoxon,cells pooled across donors,ENSG00000117228,GBP1,2.24115,5.03963e-111,4.29297e-109,True
+FCGR3A+ Monocytes,cell_wilcoxon,cells pooled across donors,ENSG00000119917,IFIT3,4.42204,1.18079e-248,9.5555e-246,True
+FCGR3A+ Monocytes,cell_wilcoxon,cells pooled across donors,ENSG00000119922,IFIT2,3.98888,8.449e-239,5.46988e-236,True
+FCGR3A+ Monocytes,cell_wilcoxon,cells pooled across donors,ENSG00000126709,IFI6,3.76126,8.74853e-238,4.04557e-235,True
+FCGR3A+ Monocytes,cell_wilcoxon,cells pooled across donors,ENSG00000134321,RSAD2,3.7551,5.61729e-232,2.02035e-229,True
+FCGR3A+ Monocytes,cell_wilcoxon,cells pooled across donors,ENSG00000157601,MX1,3.51727,1.54702e-224,4.17309e-222,True
+FCGR3A+ Monocytes,cell_wilcoxon,cells pooled across donors,ENSG00000169245,CXCL10,6.01404,1.07937e-225,3.1763e-223,True
+FCGR3A+ Monocytes,cell_wilcoxon,cells pooled across donors,ENSG00000185507,IRF7,2.98092,3.74337e-199,8.0782e-197,True
+FCGR3A+ Monocytes,cell_wilcoxon,cells pooled across donors,ENSG00000185745,IFIT1,4.87922,4.3648e-258,7.06442e-255,True
+FCGR3A+ Monocytes,cell_wilcoxon,cells pooled across donors,ENSG00000187608,ISG15,6.82741,1.36011e-260,4.40267e-257,True
+FCGR3A+ Monocytes,pb_edger_ql_paired,~ donor + condition,ENSG00000089127,OAS1,2.76538,1.29067e-14,1.98947e-12,True
+FCGR3A+ Monocytes,pb_edger_ql_paired,~ donor + condition,ENSG00000115415,STAT1,1.44649,1.21839e-08,1.76857e-07,True
+FCGR3A+ Monocytes,pb_edger_ql_paired,~ donor + condition,ENSG00000117228,GBP1,2.13116,9.20818e-12,3.77302e-10,True
+FCGR3A+ Monocytes,pb_edger_ql_paired,~ donor + condition,ENSG00000119917,IFIT3,5.14826,1.18938e-15,4.81252e-13,True
+FCGR3A+ Monocytes,pb_edger_ql_paired,~ donor + condition,ENSG00000119922,IFIT2,5.40964,2.21162e-15,7.24833e-13,True
+FCGR3A+ Monocytes,pb_edger_ql_paired,~ donor + condition,ENSG00000126709,IFI6,4.12228,3.35192e-13,2.21432e-11,True
+FCGR3A+ Monocytes,pb_edger_ql_paired,~ donor + condition,ENSG00000134321,RSAD2,5.99505,5.98348e-14,6.05266e-12,True
+FCGR3A+ Monocytes,pb_edger_ql_paired,~ donor + condition,ENSG00000157601,MX1,4.85231,7.63375e-14,7.48801e-12,True
+FCGR3A+ Monocytes,pb_edger_ql_paired,~ donor + condition,ENSG00000169245,CXCL10,5.34934,2.18278e-13,1.64318e-11,True
+FCGR3A+ Monocytes,pb_edger_ql_paired,~ donor + condition,ENSG00000185507,IRF7,3.26992,2.1243e-14,2.86514e-12,True
+FCGR3A+ Monocytes,pb_edger_ql_paired,~ donor + condition,ENSG00000185745,IFIT1,6.6836,8.49192e-15,1.44676e-12,True
+FCGR3A+ Monocytes,pb_edger_ql_paired,~ donor + condition,ENSG00000187608,ISG15,6.33375,2.44862e-14,3.17048e-12,True
+FCGR3A+ Monocytes,pb_edger_ql_unpaired,~ condition,ENSG00000089127,OAS1,2.74748,1.70032e-15,3.93139e-13,True
+FCGR3A+ Monocytes,pb_edger_ql_unpaired,~ condition,ENSG00000115415,STAT1,1.46291,7.4379e-10,1.89579e-08,True
+FCGR3A+ Monocytes,pb_edger_ql_unpaired,~ condition,ENSG00000117228,GBP1,2.11598,1.8938e-12,9.1496e-11,True
+FCGR3A+ Monocytes,pb_edger_ql_unpaired,~ condition,ENSG00000119917,IFIT3,5.11175,2.29631e-16,9.29143e-14,True
+FCGR3A+ Monocytes,pb_edger_ql_unpaired,~ condition,ENSG00000119922,IFIT2,5.30606,1.52493e-15,3.93139e-13,True
+FCGR3A+ Monocytes,pb_edger_ql_unpaired,~ condition,ENSG00000126709,IFI6,4.02877,1.50399e-13,1.15915e-11,True
+FCGR3A+ Monocytes,pb_edger_ql_unpaired,~ condition,ENSG00000134321,RSAD2,5.9331,6.90651e-14,5.7324e-12,True
+FCGR3A+ Monocytes,pb_edger_ql_unpaired,~ condition,ENSG00000157601,MX1,4.73649,6.63966e-14,5.72317e-12,True
+FCGR3A+ Monocytes,pb_edger_ql_unpaired,~ condition,ENSG00000169245,CXCL10,5.07813,4.8409e-13,3.01346e-11,True
+FCGR3A+ Monocytes,pb_edger_ql_unpaired,~ condition,ENSG00000185507,IRF7,3.21067,4.61363e-14,4.39244e-12,True
+FCGR3A+ Monocytes,pb_edger_ql_unpaired,~ condition,ENSG00000185745,IFIT1,6.53083,2.84096e-14,3.28435e-12,True
+FCGR3A+ Monocytes,pb_edger_ql_unpaired,~ condition,ENSG00000187608,ISG15,6.09916,6.12905e-14,5.51104e-12,True
+FCGR3A+ Monocytes,pb_limma_paired,~ donor + condition,ENSG00000089127,OAS1,2.78368,2.88283e-12,1.3331e-09,True
+FCGR3A+ Monocytes,pb_limma_paired,~ donor + condition,ENSG00000115415,STAT1,1.49624,1.19851e-07,2.18112e-06,True
+FCGR3A+ Monocytes,pb_limma_paired,~ donor + condition,ENSG00000117228,GBP1,2.14595,9.98337e-10,5.3983e-08,True
+FCGR3A+ Monocytes,pb_limma_paired,~ donor + condition,ENSG00000119917,IFIT3,5.51465,1.2211e-10,1.09797e-08,True
+FCGR3A+ Monocytes,pb_limma_paired,~ donor + condition,ENSG00000119922,IFIT2,5.66976,4.99302e-12,1.61624e-09,True
+FCGR3A+ Monocytes,pb_limma_paired,~ donor + condition,ENSG00000126709,IFI6,4.32154,2.05304e-10,1.58872e-08,True
+FCGR3A+ Monocytes,pb_limma_paired,~ donor + condition,ENSG00000134321,RSAD2,7.00582,5.42463e-09,2.04181e-07,True
+FCGR3A+ Monocytes,pb_limma_paired,~ donor + condition,ENSG00000157601,MX1,5.17908,3.77612e-11,5.22194e-09,True
+FCGR3A+ Monocytes,pb_limma_paired,~ donor + condition,ENSG00000169245,CXCL10,5.44927,3.87169e-11,5.22194e-09,True
+FCGR3A+ Monocytes,pb_limma_paired,~ donor + condition,ENSG00000185507,IRF7,3.27151,1.24165e-11,2.67948e-09,True
+FCGR3A+ Monocytes,pb_limma_paired,~ donor + condition,ENSG00000185745,IFIT1,7.56159,1.27922e-10,1.11915e-08,True
+FCGR3A+ Monocytes,pb_limma_paired,~ donor + condition,ENSG00000187608,ISG15,6.52153,9.94864e-12,2.40076e-09,True
+FCGR3A+ Monocytes,pb_limma_unpaired,~ condition,ENSG00000089127,OAS1,2.78368,4.90304e-15,4.46454e-12,True
+FCGR3A+ Monocytes,pb_limma_unpaired,~ condition,ENSG00000115415,STAT1,1.49624,1.41403e-09,4.92172e-08,True
+FCGR3A+ Monocytes,pb_limma_unpaired,~ condition,ENSG00000117228,GBP1,2.14595,9.41771e-12,7.25836e-10,True
+FCGR3A+ Monocytes,pb_limma_unpaired,~ condition,ENSG00000119917,IFIT3,5.51465,4.22785e-12,3.42139e-10,True
+FCGR3A+ Monocytes,pb_limma_unpaired,~ condition,ENSG00000119922,IFIT2,5.66976,3.38752e-14,1.37068e-11,True
+FCGR3A+ Monocytes,pb_limma_unpaired,~ condition,ENSG00000126709,IFI6,4.32154,2.95588e-12,2.65783e-10,True
+FCGR3A+ Monocytes,pb_limma_unpaired,~ condition,ENSG00000134321,RSAD2,7.00582,1.262e-09,4.48912e-08,True
+FCGR3A+ Monocytes,pb_limma_unpaired,~ condition,ENSG00000157601,MX1,5.17908,5.06961e-13,5.55739e-11,True
+FCGR3A+ Monocytes,pb_limma_unpaired,~ condition,ENSG00000169245,CXCL10,5.44927,4.84129e-13,5.55739e-11,True
+FCGR3A+ Monocytes,pb_limma_unpaired,~ condition,ENSG00000185507,IRF7,3.27151,3.09069e-13,4.43705e-11,True
+FCGR3A+ Monocytes,pb_limma_unpaired,~ condition,ENSG00000185745,IFIT1,7.56159,1.52098e-11,1.07031e-09,True
+FCGR3A+ Monocytes,pb_limma_unpaired,~ condition,ENSG00000187608,ISG15,6.52153,2.40415e-13,3.70583e-11,True

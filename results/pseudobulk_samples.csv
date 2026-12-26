@@ -1,0 +1,129 @@
+cell_type,sample,donor,condition,n_cells,pseudobulk_library_size,genes_detected_pseudobulk
+B cells,1015|control,1015,control,453,552545,10659
+B cells,1015|stimulated,1015,stimulated,341,436755,9798
+B cells,1016|control,1016,control,126,155845,8232
+B cells,1016|stimulated,1016,stimulated,116,140347,7427
+B cells,101|control,101,control,107,127183,7776
+B cells,101|stimulated,101,stimulated,135,162695,7837
+B cells,1039|control,1039,control,27,37551,4684
+B cells,1039|stimulated,1039,stimulated,40,66371,6047
+B cells,107|control,107,control,44,52658,5540
+B cells,107|stimulated,107,stimulated,54,72374,6040
+B cells,1244|control,1244,control,116,157830,8037
+B cells,1244|stimulated,1244,stimulated,93,127309,7338
+B cells,1256|control,1256,control,216,259126,9331
+B cells,1256|stimulated,1256,stimulated,208,265414,8991
+B cells,1488|control,1488,control,218,288109,9518
+B cells,1488|stimulated,1488,stimulated,279,383162,9655
+CD14+ Monocytes,1015|control,1015,control,779,1685517,11439
+CD14+ Monocytes,1015|stimulated,1015,stimulated,671,1681881,10690
+CD14+ Monocytes,1016|control,1016,control,369,721958,10100
+CD14+ Monocytes,1016|stimulated,1016,stimulated,329,707388,9356
+CD14+ Monocytes,101|control,101,control,202,524723,9315
+CD14+ Monocytes,101|stimulated,101,stimulated,253,726512,9211
+CD14+ Monocytes,1039|control,1039,control,126,306115,8040
+CD14+ Monocytes,1039|stimulated,1039,stimulated,165,463142,8089
+CD14+ Monocytes,107|control,107,control,209,469563,8919
+CD14+ Monocytes,107|stimulated,107,stimulated,169,436403,7913
+CD14+ Monocytes,1244|control,1244,control,415,970635,10520
+CD14+ Monocytes,1244|stimulated,1244,stimulated,290,720532,8982
+CD14+ Monocytes,1256|control,1256,control,390,987097,10388
+CD14+ Monocytes,1256|stimulated,1256,stimulated,375,988999,9723
+CD14+ Monocytes,1488|control,1488,control,295,526443,9372
+CD14+ Monocytes,1488|stimulated,1488,stimulated,348,735512,9186
+CD4 T cells,1015|control,1015,control,848,999197,11389
+CD4 T cells,1015|stimulated,1015,stimulated,734,917920,11018
+CD4 T cells,1016|control,1016,control,422,448852,10028
+CD4 T cells,1016|stimulated,1016,stimulated,353,398977,9628
+CD4 T cells,101|control,101,control,293,339937,9385
+CD4 T cells,101|stimulated,101,stimulated,382,465006,9734
+CD4 T cells,1039|control,1039,control,189,241536,8849
+CD4 T cells,1039|stimulated,1039,stimulated,281,368503,9352
+CD4 T cells,107|control,107,control,158,192128,8284
+CD4 T cells,107|stimulated,107,stimulated,186,233678,8452
+CD4 T cells,1244|control,1244,control,1068,1297945,11859
+CD4 T cells,1244|stimulated,1244,stimulated,854,1150073,11307
+CD4 T cells,1256|control,1256,control,1001,1222019,11799
+CD4 T cells,1256|stimulated,1256,stimulated,954,1218071,11535
+CD4 T cells,1488|control,1488,control,1182,1389400,11956
+CD4 T cells,1488|stimulated,1488,stimulated,1484,1880208,12188
+CD8 T cells,1015|control,1015,control,179,194603,8770
+CD8 T cells,1015|stimulated,1015,stimulated,133,162740,7913
+CD8 T cells,1016|control,1016,control,536,493454,10312
+CD8 T cells,1016|stimulated,1016,stimulated,489,488297,9955
+CD8 T cells,101|control,101,control,74,74507,6480
+CD8 T cells,101|stimulated,101,stimulated,105,116711,7184
+CD8 T cells,1039|control,1039,control,26,24971,4053
+CD8 T cells,1039|stimulated,1039,stimulated,31,35872,4394
+CD8 T cells,107|control,107,control,20,19387,3608
+CD8 T cells,107|stimulated,107,stimulated,15,15574,3100
+CD8 T cells,1244|control,1244,control,58,65738,6096
+CD8 T cells,1244|stimulated,1244,stimulated,32,37891,4779
+CD8 T cells,1256|control,1256,control,131,134349,7854
+CD8 T cells,1256|stimulated,1256,stimulated,112,122223,7428
+CD8 T cells,1488|control,1488,control,58,62119,6304
+CD8 T cells,1488|stimulated,1488,stimulated,43,53700,5740
+Dendritic cells,1015|control,1015,control,30,102176,6679
+Dendritic cells,1015|stimulated,1015,stimulated,30,111360,6302
+Dendritic cells,1016|control,1016,control,19,62914,5405
+Dendritic cells,1016|stimulated,1016,stimulated,15,45140,4645
+Dendritic cells,101|control,101,control,21,76496,5884
+Dendritic cells,101|stimulated,101,stimulated,34,108887,6503
+Dendritic cells,1039|control,1039,control,9,30803,3715
+Dendritic cells,1039|stimulated,1039,stimulated,17,46156,5098
+Dendritic cells,107|control,107,control,8,28554,3915
+Dendritic cells,107|stimulated,107,stimulated,14,47103,4539
+Dendritic cells,1244|control,1244,control,47,153631,7366
+Dendritic cells,1244|stimulated,1244,stimulated,33,114092,6097
+Dendritic cells,1256|control,1256,control,26,91672,6294
+Dendritic cells,1256|stimulated,1256,stimulated,32,87568,6295
+Dendritic cells,1488|control,1488,control,43,144430,7326
+Dendritic cells,1488|stimulated,1488,stimulated,54,176403,7569
+FCGR3A+ Monocytes,1015|control,1015,control,252,584234,9839
+FCGR3A+ Monocytes,1015|stimulated,1015,stimulated,228,581217,9138
+FCGR3A+ Monocytes,1016|control,1016,control,115,260162,8446
+FCGR3A+ Monocytes,1016|stimulated,1016,stimulated,128,304667,8216
+FCGR3A+ Monocytes,101|control,101,control,80,216343,7666
+FCGR3A+ Monocytes,101|stimulated,101,stimulated,144,400426,8739
+FCGR3A+ Monocytes,1039|control,1039,control,34,98839,5985
+FCGR3A+ Monocytes,1039|stimulated,1039,stimulated,47,146983,6253
+FCGR3A+ Monocytes,107|control,107,control,32,82383,5624
+FCGR3A+ Monocytes,107|stimulated,107,stimulated,37,96428,5521
+FCGR3A+ Monocytes,1244|control,1244,control,56,153192,7112
+FCGR3A+ Monocytes,1244|stimulated,1244,stimulated,35,105525,5536
+FCGR3A+ Monocytes,1256|control,1256,control,69,202379,7715
+FCGR3A+ Monocytes,1256|stimulated,1256,stimulated,97,296259,8109
+FCGR3A+ Monocytes,1488|control,1488,control,101,240690,8104
+FCGR3A+ Monocytes,1488|stimulated,1488,stimulated,144,342407,8400
+Megakaryocytes,1015|control,1015,control,20,32920,4561
+Megakaryocytes,1015|stimulated,1015,stimulated,20,36035,4589
+Megakaryocytes,1016|control,1016,control,8,8250,2367
+Megakaryocytes,1016|stimulated,1016,stimulated,10,11107,2746
+Megakaryocytes,101|control,101,control,11,19731,3712
+Megakaryocytes,101|stimulated,101,stimulated,9,15981,3249
+Megakaryocytes,1039|control,1039,control,31,71171,1962
+Megakaryocytes,1039|stimulated,1039,stimulated,36,70829,3109
+Megakaryocytes,107|control,107,control,6,8543,2118
+Megakaryocytes,107|stimulated,107,stimulated,4,4079,1353
+Megakaryocytes,1244|control,1244,control,14,22538,3727
+Megakaryocytes,1244|stimulated,1244,stimulated,13,17807,3658
+Megakaryocytes,1256|control,1256,control,14,19152,3484
+Megakaryocytes,1256|stimulated,1256,stimulated,17,26016,4216
+Megakaryocytes,1488|control,1488,control,18,23307,3651
+Megakaryocytes,1488|stimulated,1488,stimulated,29,39426,4868
+NK cells,1015|control,1015,control,177,173648,8826
+NK cells,1015|stimulated,1015,stimulated,195,218863,8884
+NK cells,1016|control,1016,control,128,111460,7726
+NK cells,1016|stimulated,1016,stimulated,195,188181,8363
+NK cells,101|control,101,control,70,62680,6479
+NK cells,101|stimulated,101,stimulated,104,97287,7014
+NK cells,1039|control,1039,control,19,22282,4083
+NK cells,1039|stimulated,1039,stimulated,24,27920,4280
+NK cells,107|control,107,control,40,36082,5172
+NK cells,107|stimulated,107,stimulated,46,46083,5325
+NK cells,1244|control,1244,control,105,97323,7362
+NK cells,1244|stimulated,1244,stimulated,114,114322,7304
+NK cells,1256|control,1256,control,261,227616,9264
+NK cells,1256|stimulated,1256,stimulated,231,222091,8782
+NK cells,1488|control,1488,control,116,97846,7563
+NK cells,1488|stimulated,1488,stimulated,168,157868,8123

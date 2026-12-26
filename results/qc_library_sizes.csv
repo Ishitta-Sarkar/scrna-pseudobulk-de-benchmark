@@ -1,0 +1,129 @@
+cell_type,donor,condition,n_cells,median_library_size,median_genes_detected
+B cells,101,control,107,1048.0,487.0
+B cells,101,stimulated,135,1143.0,519.0
+B cells,1015,control,453,1070.0,484.0
+B cells,1015,stimulated,341,1166.0,527.0
+B cells,1016,control,126,1042.5,475.5
+B cells,1016,stimulated,116,1110.0,497.0
+B cells,1039,control,27,1333.0,546.0
+B cells,1039,stimulated,40,1256.0,545.0
+B cells,107,control,44,1073.0,511.0
+B cells,107,stimulated,54,1184.0,538.0
+B cells,1244,control,116,1193.5,532.5
+B cells,1244,stimulated,93,1254.0,553.0
+B cells,1256,control,216,1082.5,499.0
+B cells,1256,stimulated,208,1109.5,516.0
+B cells,1488,control,218,1078.0,481.5
+B cells,1488,stimulated,279,1158.0,521.0
+CD14+ Monocytes,101,control,202,2537.5,798.5
+CD14+ Monocytes,101,stimulated,253,2829.0,781.0
+CD14+ Monocytes,1015,control,779,2056.0,646.0
+CD14+ Monocytes,1015,stimulated,671,2496.0,682.0
+CD14+ Monocytes,1016,control,369,1892.0,657.0
+CD14+ Monocytes,1016,stimulated,329,2057.0,650.0
+CD14+ Monocytes,1039,control,126,2419.5,674.0
+CD14+ Monocytes,1039,stimulated,165,2621.0,659.0
+CD14+ Monocytes,107,control,209,2161.0,662.0
+CD14+ Monocytes,107,stimulated,169,2584.0,681.0
+CD14+ Monocytes,1244,control,415,2257.0,708.0
+CD14+ Monocytes,1244,stimulated,290,2451.0,661.0
+CD14+ Monocytes,1256,control,390,2531.0,718.0
+CD14+ Monocytes,1256,stimulated,375,2594.0,688.0
+CD14+ Monocytes,1488,control,295,1583.0,546.0
+CD14+ Monocytes,1488,stimulated,348,2037.0,580.5
+CD4 T cells,101,control,293,1124.0,476.0
+CD4 T cells,101,stimulated,382,1164.0,494.5
+CD4 T cells,1015,control,848,1123.5,493.0
+CD4 T cells,1015,stimulated,734,1185.0,506.0
+CD4 T cells,1016,control,422,1043.0,470.0
+CD4 T cells,1016,stimulated,353,1109.0,503.0
+CD4 T cells,1039,control,189,1245.0,523.0
+CD4 T cells,1039,stimulated,281,1221.0,527.0
+CD4 T cells,107,control,158,1197.0,487.0
+CD4 T cells,107,stimulated,186,1206.5,498.5
+CD4 T cells,1244,control,1068,1183.5,487.0
+CD4 T cells,1244,stimulated,854,1315.5,534.5
+CD4 T cells,1256,control,1001,1189.0,510.0
+CD4 T cells,1256,stimulated,954,1252.5,524.5
+CD4 T cells,1488,control,1182,1125.0,465.0
+CD4 T cells,1488,stimulated,1484,1230.0,503.0
+CD8 T cells,101,control,74,948.5,449.5
+CD8 T cells,101,stimulated,105,1046.0,484.0
+CD8 T cells,1015,control,179,986.0,479.0
+CD8 T cells,1015,stimulated,133,1110.0,511.0
+CD8 T cells,1016,control,536,886.0,431.5
+CD8 T cells,1016,stimulated,489,933.0,444.0
+CD8 T cells,1039,control,26,935.5,462.5
+CD8 T cells,1039,stimulated,31,1031.0,491.0
+CD8 T cells,107,control,20,951.5,443.5
+CD8 T cells,107,stimulated,15,983.0,484.0
+CD8 T cells,1244,control,58,1025.0,472.5
+CD8 T cells,1244,stimulated,32,1151.5,513.0
+CD8 T cells,1256,control,131,905.0,459.0
+CD8 T cells,1256,stimulated,112,949.5,462.0
+CD8 T cells,1488,control,58,933.0,454.0
+CD8 T cells,1488,stimulated,43,1068.0,486.0
+Dendritic cells,101,control,21,3643.0,1088.0
+Dendritic cells,101,stimulated,34,3486.0,971.0
+Dendritic cells,1015,control,30,3640.5,1131.5
+Dendritic cells,1015,stimulated,30,4106.0,1005.5
+Dendritic cells,1016,control,19,3777.0,1010.0
+Dendritic cells,1016,stimulated,15,2806.0,987.0
+Dendritic cells,1039,control,9,3158.0,930.0
+Dendritic cells,1039,stimulated,17,2778.0,1078.0
+Dendritic cells,107,control,8,3460.5,1061.0
+Dendritic cells,107,stimulated,14,3444.5,1013.5
+Dendritic cells,1244,control,47,3324.0,949.0
+Dendritic cells,1244,stimulated,33,3399.0,905.0
+Dendritic cells,1256,control,26,3982.0,1036.5
+Dendritic cells,1256,stimulated,32,2789.0,1007.0
+Dendritic cells,1488,control,43,3601.0,1097.0
+Dendritic cells,1488,stimulated,54,3187.5,965.5
+FCGR3A+ Monocytes,101,control,80,2646.0,844.0
+FCGR3A+ Monocytes,101,stimulated,144,2835.5,848.0
+FCGR3A+ Monocytes,1015,control,252,2379.5,787.5
+FCGR3A+ Monocytes,1015,stimulated,228,2526.0,766.5
+FCGR3A+ Monocytes,1016,control,115,2283.0,780.0
+FCGR3A+ Monocytes,1016,stimulated,128,2459.0,802.5
+FCGR3A+ Monocytes,1039,control,34,2980.5,879.0
+FCGR3A+ Monocytes,1039,stimulated,47,3224.0,861.0
+FCGR3A+ Monocytes,107,control,32,2670.5,822.0
+FCGR3A+ Monocytes,107,stimulated,37,2664.0,801.0
+FCGR3A+ Monocytes,1244,control,56,2763.0,885.0
+FCGR3A+ Monocytes,1244,stimulated,35,3161.0,819.0
+FCGR3A+ Monocytes,1256,control,69,2989.0,872.0
+FCGR3A+ Monocytes,1256,stimulated,97,2914.0,857.0
+FCGR3A+ Monocytes,1488,control,101,2355.0,765.0
+FCGR3A+ Monocytes,1488,stimulated,144,2445.5,753.0
+Megakaryocytes,101,control,11,1138.0,524.0
+Megakaryocytes,101,stimulated,9,1244.0,538.0
+Megakaryocytes,1015,control,20,1540.0,608.0
+Megakaryocytes,1015,stimulated,20,1306.0,602.0
+Megakaryocytes,1016,control,8,885.0,455.5
+Megakaryocytes,1016,stimulated,10,1222.0,502.0
+Megakaryocytes,1039,control,31,2148.0,67.0
+Megakaryocytes,1039,stimulated,36,1710.0,81.5
+Megakaryocytes,107,control,6,1248.5,486.5
+Megakaryocytes,107,stimulated,4,1094.5,492.0
+Megakaryocytes,1244,control,14,1485.0,581.0
+Megakaryocytes,1244,stimulated,13,1025.0,466.0
+Megakaryocytes,1256,control,14,1335.5,578.0
+Megakaryocytes,1256,stimulated,17,1387.0,636.0
+Megakaryocytes,1488,control,18,1200.0,494.0
+Megakaryocytes,1488,stimulated,29,1314.0,553.0
+NK cells,101,control,70,853.5,465.5
+NK cells,101,stimulated,104,885.0,447.5
+NK cells,1015,control,177,917.0,501.0
+NK cells,1015,stimulated,195,1043.0,519.0
+NK cells,1016,control,128,827.5,423.0
+NK cells,1016,stimulated,195,913.0,453.0
+NK cells,1039,control,19,1054.0,544.0
+NK cells,1039,stimulated,24,1003.5,484.5
+NK cells,107,control,40,875.5,460.0
+NK cells,107,stimulated,46,986.0,488.5
+NK cells,1244,control,105,906.0,457.0
+NK cells,1244,stimulated,114,977.0,455.0
+NK cells,1256,control,261,822.0,447.0
+NK cells,1256,stimulated,231,905.0,459.0
+NK cells,1488,control,116,776.5,419.0
+NK cells,1488,stimulated,168,869.0,441.5
